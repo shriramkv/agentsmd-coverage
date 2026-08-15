@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentsmd-coverage"
+version = "0.1.0"
+description = "Report AGENTS.md coverage across a repository or monorepo"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Shriram K Vasudevan"}]
+keywords = ["agents.md", "aaif", "coverage", "monorepo", "agents", "documentation"]
+
+[project.scripts]
+agentsmd-coverage = "agentsmd_coverage.cli:main"
+
+[tool.setuptools]
+packages = ["agentsmd_coverage"]
